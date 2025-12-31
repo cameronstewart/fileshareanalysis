@@ -1,0 +1,66 @@
+# ===========================================
+# PRIVATE DATA - NEVER COMMIT
+# ===========================================
+# Put your personal analysis data in these directories
+private_data/
+my_data/
+data/
+
+# ===========================================
+# DATA FILES (to prevent accidental commits)
+# ===========================================
+*.csv
+*.xlsx
+*.xls
+*.feather
+*.parquet
+*.json
+*.xml
+
+# Except sample/example files (uncomment if needed)
+# !sample_*.csv
+# !example_*.csv
+
+# ===========================================
+# JUPYTER NOTEBOOK
+# ===========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ===========================================
+# SYSTEM FILES
+# ===========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================================
+# PYTHON
+# ===========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.env
+.venv
+env/
+venv/
+
+# ===========================================
+# R
+# ===========================================
+.Rhistory
+.Rdata
+.RData
+.Ruserdata
+
+# ===========================================
+# IDE
+# ===========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
